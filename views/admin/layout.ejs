@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %> | Admin | <%= site.name %></title>
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <div class="admin-brand">
+        <svg width="22" height="22" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 10 L56 21 L32 32 L8 21 Z" fill="#d9a441"/>
+          <path d="M18 25.5 V38 C18 42 24.5 46 32 46 C39.5 46 46 42 46 38 V25.5 L32 32 Z" fill="#fff"/>
+        </svg>
+        <span>Admin Panel</span>
+      </div>
+      <nav class="admin-nav">
+        <a href="/admin" class="<%= adminPath === '/' ? 'active' : '' %>">Dashboard</a>
+        <a href="/admin/news" class="<%= adminPath.startsWith('/news') ? 'active' : '' %>">News & Events</a>
+        <a href="/admin/staff" class="<%= adminPath.startsWith('/staff') ? 'active' : '' %>">Staff</a>
+        <a href="/admin/gallery" class="<%= adminPath.startsWith('/gallery') ? 'active' : '' %>">Gallery</a>
+        <a href="/admin/messages" class="<%= adminPath.startsWith('/messages') ? 'active' : '' %>">Contact Messages</a>
+        <a href="/admin/settings" class="<%= adminPath.startsWith('/settings') ? 'active' : '' %>">Site Settings</a>
+      </nav>
+      <div class="admin-sidebar-footer">
+        <a href="/" target="_blank" class="admin-view-site">View Site ↗</a>
+        <form action="/admin/logout" method="POST">
+          <button type="submit" class="admin-logout-btn">Log Out</button>
+        </form>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <h1><%= title %></h1>
+      </header>
+      <main class="admin-content">
+        <% if (flash) { %>
+          <div class="admin-alert admin-alert-<%= flash.type %>"><%= flash.message %></div>
+        <% } %>
+        <%- body %>
+      </main>
+    </div>
+  </div>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

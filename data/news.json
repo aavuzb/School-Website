@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "slug": "welcome-new-academic-year",
+    "date": "2026-08-25",
+    "category": "announcement",
+    "image": "/images/news/welcome-new-year.svg",
+    "title": {
+      "en": "Welcome to the New Academic Year!",
+      "uz": "Yangi o'quv yili bilan tabriklaymiz!",
+      "ko": "새 학년을 환영합니다!"
+    },
+    "summary": {
+      "en": "We are excited to welcome all students and families back for another wonderful year of learning.",
+      "uz": "Barcha o'quvchi va ota-onalarni yana bir ajoyib o'quv yili bilan kutib olishdan xursandmiz.",
+      "ko": "모든 학생과 가족 여러분을 또 한 번 멋진 학습의 해로 맞이하게 되어 기쁩니다."
+    },
+    "content": {
+      "en": "Dear families, we are thrilled to open our doors for the new academic year. Our teachers have prepared engaging lessons across English, Uzbek, and Korean classrooms, and we can't wait to see our students grow. Orientation week will include campus tours, class introductions, and a welcome assembly for all grade levels. Please make sure your child arrives 15 minutes early on the first day to collect their schedule and classroom assignment.",
+      "uz": "Hurmatli oilalar, biz yangi o'quv yilini boshlashdan g'oyat mamnunmiz. O'qituvchilarimiz ingliz, o'zbek va koreys tillaridagi sinflar uchun qiziqarli darslar tayyorlashdi va o'quvchilarimizning rivojini ko'rishni intiqlik bilan kutamiz. Moslashuv haftasida kampus bo'ylab sayohat, sinflar bilan tanishuv va barcha sinflar uchun tantanali yig'ilish o'tkaziladi. Farzandingiz birinchi kuni jadval va sinf xonasi haqida ma'lumot olish uchun 15 daqiqa oldin kelishini ta'minlang.",
+      "ko": "학부모님께, 새 학년을 맞이하게 되어 매우 기쁩니다. 저희 교사진은 영어, 우즈베크어, 한국어 수업을 위한 흥미로운 수업을 준비했으며, 학생들의 성장을 기대하고 있습니다. 오리엔테이션 주간에는 캠퍼스 투어, 학급 소개, 전 학년 대상 환영 조회가 진행됩니다. 첫날에는 시간표와 배정된 교실을 안내받을 수 있도록 15분 일찍 도착해 주시기 바랍니다."
+    }
+  },
+  {
+    "id": 2,
+    "slug": "annual-cultural-festival",
+    "date": "2026-09-18",
+    "category": "event",
+    "image": "/images/news/cultural-festival.svg",
+    "title": {
+      "en": "Annual Cultural Festival — Save the Date",
+      "uz": "Yillik madaniy festival — sanani belgilab qo'ying",
+      "ko": "연례 문화 축제 — 일정 안내"
+    },
+    "summary": {
+      "en": "Join us for a celebration of Uzbek, Korean, and international traditions with music, food, and performances.",
+      "uz": "Musiqa, taomlar va chiqishlar bilan o'zbek, koreys va xalqaro an'analarni nishonlashga qo'shiling.",
+      "ko": "음악, 음식, 공연과 함께 우즈베키스탄, 한국, 그리고 세계 여러 나라의 전통을 기념하는 축제에 함께해 주세요."
+    },
+    "content": {
+      "en": "Mark your calendars! Our Annual Cultural Festival will take place on the school grounds, featuring student performances, traditional music and dance, an international food fair, and craft booths from classes across every grade. This much-loved event celebrates the diversity of our school community. Volunteers are welcome — please contact the front office if you would like to help.",
+      "uz": "Kalendaringizga belgilab qo'ying! Yillik madaniy festivalimiz maktab hududida bo'lib o'tadi va u o'quvchilar chiqishlari, an'anaviy musiqa hamda raqslar, xalqaro taomlar ko'rgazmasi va har bir sinfning hunarmandchilik burchaklarini o'z ichiga oladi. Bu sevimli tadbir maktab jamoamizning xilma-xilligini nishonlaydi. Ko'ngillilar taklif qilinadi — yordam bermoqchi bo'lsangiz, qabulxonaga murojaat qiling.",
+      "ko": "일정을 확인해 주세요! 연례 문화 축제가 교내에서 열리며, 학생 공연, 전통 음악과 춤, 세계 음식 박람회, 그리고 각 학년의 공예 부스가 준비됩니다. 이 행사는 우리 학교 공동체의 다양성을 기념하는 매우 사랑받는 행사입니다. 자원봉사를 원하시는 분은 행정실로 문의해 주세요."
+    }
+  },
+  {
+    "id": 3,
+    "slug": "admissions-open-next-year",
+    "date": "2026-10-02",
+    "category": "announcement",
+    "image": "/images/news/admissions-open.svg",
+    "title": {
+      "en": "Admissions Now Open for Next Academic Year",
+      "uz": "Keyingi o'quv yili uchun qabul ochildi",
+      "ko": "다음 학년도 입학 신청이 시작되었습니다"
+    },
+    "summary": {
+      "en": "We are now accepting applications for Kindergarten through Grade 11 for the upcoming academic year.",
+      "uz": "Kelgusi o'quv yili uchun bog'cha guruhidan 11-sinfgacha bo'lgan bosqichlarga arizalar qabul qilinmoqda.",
+      "ko": "다가오는 학년도 유치부부터 11학년까지 지원서를 접수하고 있습니다."
+    },
+    "content": {
+      "en": "Applications for the upcoming academic year are officially open. We encourage interested families to schedule a campus tour and submit their application early, as spaces fill quickly in popular grade levels. Visit our Admissions page for the full step-by-step process, required documents, and a link to contact our admissions office directly.",
+      "uz": "Kelgusi o'quv yili uchun arizalar rasman qabul qilinmoqda. Qiziqqan oilalarni kampusga tashrif buyurishni rejalashtirish va arizani erta topshirishga taklif qilamiz, chunki mashhur sinflarda o'rinlar tezda to'lib qoladi. To'liq bosqichma-bosqich jarayon, zarur hujjatlar va qabul bo'limi bilan bog'lanish uchun Qabul sahifamizga tashrif buyuring.",
+      "ko": "다가오는 학년도 지원서 접수가 공식적으로 시작되었습니다. 인기 학년의 정원은 빠르게 마감되므로 관심 있는 가정은 캠퍼스 투어를 예약하고 지원서를 조기에 제출하시기를 권장합니다. 전체 지원 절차, 필요 서류, 입학 사무실 연락처는 입학 안내 페이지를 확인해 주세요."
+    }
+  }
+]

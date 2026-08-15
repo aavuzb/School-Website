@@ -1,0 +1,37 @@
+<div class="admin-stats-grid">
+  <a href="/admin/news" class="admin-stat-card">
+    <span class="admin-stat-number"><%= counts.news %></span>
+    <span class="admin-stat-label">News & Events</span>
+  </a>
+  <a href="/admin/staff" class="admin-stat-card">
+    <span class="admin-stat-number"><%= counts.staff %></span>
+    <span class="admin-stat-label">Staff Members</span>
+  </a>
+  <a href="/admin/gallery" class="admin-stat-card">
+    <span class="admin-stat-number"><%= counts.gallery %></span>
+    <span class="admin-stat-label">Gallery Photos</span>
+  </a>
+  <a href="/admin/messages" class="admin-stat-card">
+    <span class="admin-stat-number"><%= counts.messages %></span>
+    <span class="admin-stat-label">Contact Messages<% if (counts.unread > 0) { %> <span class="admin-badge-unread"><%= counts.unread %> new</span><% } %></span>
+  </a>
+</div>
+
+<div class="admin-panel">
+  <h2>Quick Actions</h2>
+  <div class="admin-quick-actions">
+    <a href="/admin/news/new" class="btn btn-secondary">+ New Article</a>
+    <a href="/admin/staff/new" class="btn btn-secondary">+ New Staff Member</a>
+    <a href="/admin/gallery/new" class="btn btn-secondary">+ New Photo</a>
+    <a href="/admin/settings" class="btn btn-secondary">Edit Site Settings</a>
+  </div>
+</div>
+
+<div class="admin-panel">
+  <h2>About this panel</h2>
+  <p style="color:var(--admin-text-muted); max-width:640px;">
+    Changes you make here update the website immediately &mdash; no restart needed.
+    News, staff, and gallery captions can be filled in for English, Uzbek, and Korean;
+    if a translation is left blank, the site will automatically show the English text instead.
+  </p>
+</div>

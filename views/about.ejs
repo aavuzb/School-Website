@@ -1,0 +1,103 @@
+<section class="page-header">
+  <div class="container">
+    <h1 class="reveal"><%= __('about.title') %></h1>
+    <p class="reveal"><%= __('about.subtitle') %></p>
+  </div>
+</section>
+
+<section class="section" style="padding-bottom:0;">
+  <div class="container">
+    <div class="news-card-image reveal" style="border-radius: var(--radius-lg); height: 300px; background:none; padding:0;">
+      <img src="/images/about-story.svg" alt="<%= __('about.story_title') %>">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid-2" style="align-items:center;">
+      <div class="reveal">
+        <span class="section-eyebrow"><%= __('about.story_title') %></span>
+        <h2 style="margin-bottom:18px;"><%= site.name %></h2>
+        <p style="color:var(--color-text-muted); margin-bottom:16px;"><%= __('about.story_text_1', site.name) %></p>
+        <p style="color:var(--color-text-muted);"><%= __('about.story_text_2') %></p>
+      </div>
+      <div class="grid reveal-group" style="gap:20px;">
+        <div class="card reveal">
+          <h3><%= __('about.mission_title') %></h3>
+          <p><%= __('about.mission_text') %></p>
+        </div>
+        <div class="card reveal">
+          <h3><%= __('about.vision_title') %></h3>
+          <p><%= __('about.vision_text') %></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow"><%= __('about.values_title') %></span>
+      <h2><%= __('about.values_title') %></h2>
+    </div>
+    <div class="grid grid-2 reveal-group" style="max-width:900px; margin:0 auto; gap: 0 40px;">
+      <div class="value-item reveal">
+        <div class="value-number">01</div>
+        <div><h3><%= __('about.value_1') %></h3><p><%= __('about.value_1_text') %></p></div>
+      </div>
+      <div class="value-item reveal">
+        <div class="value-number">02</div>
+        <div><h3><%= __('about.value_2') %></h3><p><%= __('about.value_2_text') %></p></div>
+      </div>
+      <div class="value-item reveal">
+        <div class="value-number">03</div>
+        <div><h3><%= __('about.value_3') %></h3><p><%= __('about.value_3_text') %></p></div>
+      </div>
+      <div class="value-item reveal">
+        <div class="value-number">04</div>
+        <div><h3><%= __('about.value_4') %></h3><p><%= __('about.value_4_text') %></p></div>
+      </div>
+      <div class="value-item reveal">
+        <div class="value-number">05</div>
+        <div><h3><%= __('about.value_5') %></h3><p><%= __('about.value_5_text') %></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow"><%= __('about.facilities_title') %></span>
+      <h2><%= __('about.facilities_subtitle') %></h2>
+    </div>
+    <div class="grid grid-3 reveal-group">
+      <div class="facility-tile reveal">
+        <span class="icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 9h1M14 9h1M9 13h1M14 13h1M9 17h6"/></svg></span>
+        <%= __('about.facility_1') %>
+      </div>
+      <div class="facility-tile reveal">
+        <span class="icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v6l-6 9a2 2 0 0 0 2 3h14a2 2 0 0 0 2-3l-6-9V3"/><path d="M9 3h6"/></svg></span>
+        <%= __('about.facility_2') %>
+      </div>
+      <div class="facility-tile reveal">
+        <span class="icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></span>
+        <%= __('about.facility_3') %>
+      </div>
+      <div class="facility-tile reveal">
+        <span class="icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></span>
+        <%= __('about.facility_4') %>
+      </div>
+      <div class="facility-tile reveal">
+        <span class="icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+        <%= __('about.facility_5') %>
+      </div>
+      <div class="facility-tile reveal">
+        <span class="icon-wrap"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M5 7v13h14V7M9 11h6M9 15h6"/></svg></span>
+        <%= __('about.facility_6') %>
+      </div>
+    </div>
+  </div>
+</section>

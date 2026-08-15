@@ -1,0 +1,33 @@
+<% if (messages.length === 0) { %>
+  <p class="admin-empty">No messages have been submitted yet.</p>
+<% } else { %>
+  <div class="admin-table-wrap">
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th></th>
+          <th>From</th>
+          <th>Subject</th>
+          <th>Received</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <% messages.forEach(function (m) { %>
+          <tr class="<%= m.read ? '' : 'admin-row-unread' %>">
+            <td><% if (!m.read) { %><span class="admin-dot"></span><% } %></td>
+            <td><a href="/admin/messages/<%= m.id %>" class="admin-link"><%= m.name %></a><br><span class="admin-muted"><%= m.email %></span></td>
+            <td><%= m.subject || '—' %></td>
+            <td class="admin-muted"><%= new Date(m.receivedAt).toLocaleString() %></td>
+            <td class="admin-row-actions">
+              <a href="/admin/messages/<%= m.id %>" class="admin-link">View</a>
+              <form action="/admin/messages/<%= m.id %>/delete" method="POST" class="admin-inline-form" data-confirm="Delete this message?">
+                <button type="submit" class="admin-link admin-link-danger">Delete</button>
+              </form>
+            </td>
+          </tr>
+        <% }); %>
+      </tbody>
+    </table>
+  </div>
+<% } %>

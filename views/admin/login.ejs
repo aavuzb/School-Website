@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %> | <%= site.name %></title>
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="login-body">
+  <div class="login-card">
+    <div class="login-brand">
+      <svg width="34" height="34" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 10 L56 21 L32 32 L8 21 Z" fill="#d9a441"/>
+        <path d="M18 25.5 V38 C18 42 24.5 46 32 46 C39.5 46 46 42 46 38 V25.5 L32 32 Z" fill="#fff"/>
+      </svg>
+      <span><%= site.name %></span>
+    </div>
+    <h1>Admin Login</h1>
+    <p class="login-subtitle">Sign in to manage news, staff, gallery, and messages.</p>
+
+    <% if (error) { %>
+      <div class="admin-alert admin-alert-error"><%= error %></div>
+    <% } %>
+
+    <form action="/admin/login" method="POST">
+      <div class="field">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required autofocus>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Log In</button>
+    </form>
+
+    <a href="/" class="login-back">← Back to website</a>
+  </div>
+</body>
+</html>

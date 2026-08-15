@@ -1,0 +1,94 @@
+<%
+  const t = item.title || {};
+  const s = item.summary || {};
+  const c = item.content || {};
+%>
+<form action="<%= isNew ? '/admin/news/new' : `/admin/news/${item.id}/edit` %>" method="POST" enctype="multipart/form-data" class="admin-form">
+  <div class="admin-panel">
+    <h2>Cover Image</h2>
+    <% if (!isNew && item.image) { %>
+      <div class="admin-gallery-thumb" style="background-image:url('<%= item.image %>'); width:260px; height:120px; margin-bottom:16px;"></div>
+    <% } %>
+    <div class="field">
+      <label for="image">Upload Image <span class="admin-muted">(JPG, PNG, WEBP, or GIF, up to 5MB<%= isNew ? '' : ' — leave blank to keep current image' %>)</span></label>
+      <input type="file" id="image" name="image" accept=".jpg,.jpeg,.png,.webp,.gif">
+    </div>
+    <p class="admin-muted">If no image is set, a simple icon placeholder is shown instead.</p>
+  </div>
+
+  <div class="admin-panel">
+    <h2>Details</h2>
+    <div class="admin-form-row">
+      <div class="field">
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" value="<%= item.date %>">
+      </div>
+      <div class="field">
+        <label for="category">Category</label>
+        <select id="category" name="category">
+          <option value="announcement" <%= item.category === 'announcement' ? 'selected' : '' %>>Announcement</option>
+          <option value="event" <%= item.category === 'event' ? 'selected' : '' %>>Event</option>
+          <option value="achievement" <%= item.category === 'achievement' ? 'selected' : '' %>>Achievement</option>
+          <option value="general" <%= item.category === 'general' ? 'selected' : '' %>>General</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="slug">URL slug <span class="admin-muted">(optional)</span></label>
+        <input type="text" id="slug" name="slug" value="<%= item.slug || '' %>" placeholder="auto-generated from English title">
+      </div>
+    </div>
+  </div>
+
+  <div class="admin-panel">
+    <h2>English <span class="admin-muted">(required)</span></h2>
+    <div class="field">
+      <label for="title-en">Title</label>
+      <input type="text" id="title-en" name="title[en]" value="<%= t.en || '' %>" required>
+    </div>
+    <div class="field">
+      <label for="summary-en">Summary</label>
+      <textarea id="summary-en" name="summary[en]" rows="2" required><%= s.en || '' %></textarea>
+    </div>
+    <div class="field">
+      <label for="content-en">Full Content</label>
+      <textarea id="content-en" name="content[en]" rows="6" required><%= c.en || '' %></textarea>
+    </div>
+  </div>
+
+  <div class="admin-panel">
+    <h2>Uzbek <span class="admin-muted">(optional &mdash; falls back to English if left blank)</span></h2>
+    <div class="field">
+      <label for="title-uz">Title</label>
+      <input type="text" id="title-uz" name="title[uz]" value="<%= t.uz || '' %>">
+    </div>
+    <div class="field">
+      <label for="summary-uz">Summary</label>
+      <textarea id="summary-uz" name="summary[uz]" rows="2"><%= s.uz || '' %></textarea>
+    </div>
+    <div class="field">
+      <label for="content-uz">Full Content</label>
+      <textarea id="content-uz" name="content[uz]" rows="6"><%= c.uz || '' %></textarea>
+    </div>
+  </div>
+
+  <div class="admin-panel">
+    <h2>Korean <span class="admin-muted">(optional &mdash; falls back to English if left blank)</span></h2>
+    <div class="field">
+      <label for="title-ko">Title</label>
+      <input type="text" id="title-ko" name="title[ko]" value="<%= t.ko || '' %>">
+    </div>
+    <div class="field">
+      <label for="summary-ko">Summary</label>
+      <textarea id="summary-ko" name="summary[ko]" rows="2"><%= s.ko || '' %></textarea>
+    </div>
+    <div class="field">
+      <label for="content-ko">Full Content</label>
+      <textarea id="content-ko" name="content[ko]" rows="6"><%= c.ko || '' %></textarea>
+    </div>
+  </div>
+
+  <div class="admin-form-actions">
+    <button type="submit" class="btn btn-primary"><%= isNew ? 'Publish Article' : 'Save Changes' %></button>
+    <a href="/admin/news" class="btn btn-ghost">Cancel</a>
+  </div>
+</form>

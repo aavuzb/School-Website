@@ -1,0 +1,51 @@
+<%
+  const navItems = [
+    { href: '/', key: 'nav.home' },
+    { href: '/about', key: 'nav.about' },
+    { href: '/academics', key: 'nav.academics' },
+    { href: '/admissions', key: 'nav.admissions' },
+    { href: '/news', key: 'nav.news' },
+    { href: '/gallery', key: 'nav.gallery' },
+    { href: '/staff', key: 'nav.staff' },
+    { href: '/contact', key: 'nav.contact' }
+  ];
+  const isActive = (href) => href === '/' ? currentPath === '/' : currentPath.startsWith(href);
+%>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="/" class="brand">
+      <span class="brand-mark">
+        <svg width="22" height="22" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 10 L56 21 L32 32 L8 21 Z" fill="#d9a441"/>
+          <path d="M18 25.5 V38 C18 42 24.5 46 32 46 C39.5 46 46 42 46 38 V25.5 L32 32 Z" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="brand-name"><%= site.name %></span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary">
+      <% navItems.forEach(function (item) { %>
+        <a href="<%= item.href %>" class="<%= isActive(item.href) ? 'active' : '' %>"><%= __(item.key) %></a>
+      <% }); %>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch">
+        <button type="button" class="lang-btn" aria-haspopup="true" aria-expanded="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <%= languages.find(l => l.code === currentLocale).short %>
+        </button>
+        <div class="lang-menu">
+          <% languages.forEach(function (lang) { %>
+            <a href="/lang/<%= lang.code %>" class="<%= currentLocale === lang.code ? 'active' : '' %>"><%= lang.label %></a>
+          <% }); %>
+        </div>
+      </div>
+
+      <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg class="icon-menu" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg class="icon-close" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>

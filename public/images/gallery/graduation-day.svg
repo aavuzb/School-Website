@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b8842b"/>
+      <stop offset="100%" stop-color="#8a611f"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+
+  <g transform="translate(400,290)">
+    <ellipse cx="0" cy="150" rx="180" ry="20" fill="#4a3210" opacity="0.35"/>
+
+    <!-- mortarboard -->
+    <polygon points="0,-120 210,-40 0,40 -210,-40" fill="#0d2138"/>
+    <ellipse cx="0" cy="-15" rx="95" ry="40" fill="#1b3a5c"/>
+    <rect x="-14" y="-15" width="28" height="70" rx="8" fill="#1b3a5c"/>
+    <circle cx="0" cy="-40" r="14" fill="#f0c876"/>
+    <path d="M 0,-40 Q 130,10 120,110" fill="none" stroke="#f0c876" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="120" cy="120" r="16" fill="#f0c876"/>
+
+    <!-- diploma scroll -->
+    <g transform="translate(0,135)">
+      <rect x="-65" y="-16" width="130" height="32" rx="16" fill="#f4f7fa"/>
+      <circle cx="-65" cy="0" r="16" fill="#e2e8f0"/>
+      <circle cx="65" cy="0" r="16" fill="#e2e8f0"/>
+      <rect x="-32" y="-24" width="64" height="10" rx="5" fill="#0f8a72"/>
+    </g>
+
+    <!-- confetti -->
+    <g>
+      <rect x="-250" y="-160" width="12" height="12" fill="#0f8a72" transform="rotate(20 -244 -154)"/>
+      <rect x="230" y="-140" width="10" height="10" fill="#f4f7fa" transform="rotate(-15 235 -135)"/>
+      <circle cx="-220" cy="60" r="7" fill="#f4f7fa"/>
+      <circle cx="240" cy="-40" r="6" fill="#0f8a72"/>
+      <rect x="200" y="70" width="10" height="10" fill="#f4f7fa" transform="rotate(30 205 75)"/>
+    </g>
+  </g>
+</svg>

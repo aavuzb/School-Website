@@ -1,0 +1,30 @@
+<div class="admin-toolbar">
+  <a href="/admin/gallery/new" class="btn btn-primary">+ New Photo</a>
+</div>
+
+<% if (gallery.length === 0) { %>
+  <p class="admin-empty">No photos yet. Add your first one above.</p>
+<% } else { %>
+  <div class="admin-gallery-grid">
+    <% gallery.forEach(function (item) { %>
+      <div class="admin-gallery-card">
+        <% if (item.image) { %>
+          <div class="admin-gallery-thumb" style="background-image:url('<%= item.image %>');"></div>
+        <% } else { %>
+          <div class="admin-gallery-thumb admin-gallery-thumb-empty" style="background:linear-gradient(135deg, <%= item.colorA %>, <%= item.colorB %>);">
+            <span>No photo uploaded</span>
+          </div>
+        <% } %>
+        <div class="admin-gallery-card-body">
+          <p><%= item.caption.en %></p>
+          <div class="admin-row-actions">
+            <a href="/admin/gallery/<%= item.id %>/edit" class="admin-link">Edit</a>
+            <form action="/admin/gallery/<%= item.id %>/delete" method="POST" class="admin-inline-form" data-confirm="Delete this photo?">
+              <button type="submit" class="admin-link admin-link-danger">Delete</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    <% }); %>
+  </div>
+<% } %>

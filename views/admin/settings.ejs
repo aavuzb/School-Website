@@ -1,0 +1,60 @@
+<form action="/admin/settings" method="POST" class="admin-form">
+  <div class="admin-panel">
+    <h2>School Information</h2>
+    <div class="field">
+      <label for="name">School Name</label>
+      <input type="text" id="name" name="name" value="<%= site.name %>" required>
+    </div>
+    <div class="admin-form-row">
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" value="<%= site.email %>" required>
+      </div>
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input type="text" id="phone" name="phone" value="<%= site.phone %>" required>
+      </div>
+    </div>
+    <div class="field">
+      <label for="address">Address</label>
+      <input type="text" id="address" name="address" value="<%= site.address %>" required>
+    </div>
+  </div>
+
+  <div class="admin-panel">
+    <h2>Social Links <span class="admin-muted">(leave blank to hide the icon in the footer)</span></h2>
+    <div class="admin-form-row">
+      <div class="field">
+        <label for="facebook">Facebook URL</label>
+        <input type="url" id="facebook" name="facebook" value="<%= site.social.facebook %>">
+      </div>
+      <div class="field">
+        <label for="instagram">Instagram URL</label>
+        <input type="url" id="instagram" name="instagram" value="<%= site.social.instagram %>">
+      </div>
+    </div>
+    <div class="admin-form-row">
+      <div class="field">
+        <label for="youtube">YouTube URL</label>
+        <input type="url" id="youtube" name="youtube" value="<%= site.social.youtube %>">
+      </div>
+      <div class="field">
+        <label for="telegram">Telegram URL</label>
+        <input type="url" id="telegram" name="telegram" value="<%= site.social.telegram %>">
+      </div>
+    </div>
+  </div>
+
+  <div class="admin-form-actions">
+    <button type="submit" class="btn btn-primary">Save Settings</button>
+  </div>
+</form>
+
+<div class="admin-panel">
+  <h2>Admin Login Credentials</h2>
+  <p class="admin-muted">
+    The admin username and password are set in the <code>.env</code> file
+    (<code>ADMIN_USERNAME</code> and <code>ADMIN_PASSWORD</code>) for security.
+    Edit that file directly and restart the server to change your login.
+  </p>
+</div>

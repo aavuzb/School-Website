@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="<%= currentLocale %>">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %> | <%= site.name %></title>
+  <meta name="description" content="<%= __('home.hero_subtitle') %>">
+  <link rel="canonical" href="<%= currentUrl %>">
+
+  <!-- Open Graph / social sharing preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="<%= site.name %>">
+  <meta property="og:title" content="<%= title %> | <%= site.name %>">
+  <meta property="og:description" content="<%= __('home.hero_subtitle') %>">
+  <meta property="og:url" content="<%= currentUrl %>">
+  <meta property="og:image" content="<%= origin %>/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="<%= { en: 'en_US', uz: 'uz_UZ', ko: 'ko_KR' }[currentLocale] %>">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="<%= title %> | <%= site.name %>">
+  <meta name="twitter:description" content="<%= __('home.hero_subtitle') %>">
+  <meta name="twitter:image" content="<%= origin %>/images/og-image.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+</head>
+<body>
+  <a href="#main-content" class="skip-link"><%= __('common.skip_to_content') %></a>
+
+  <%- include('partials/header') %>
+
+  <main id="main-content">
+    <%- body %>
+  </main>
+
+  <%- include('partials/footer') %>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

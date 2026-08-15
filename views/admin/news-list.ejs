@@ -1,0 +1,43 @@
+<div class="admin-toolbar">
+  <a href="/admin/news/new" class="btn btn-primary">+ New Article</a>
+</div>
+
+<% if (news.length === 0) { %>
+  <p class="admin-empty">No articles yet. Create your first one above.</p>
+<% } else { %>
+  <div class="admin-table-wrap">
+    <table class="admin-table">
+      <thead>
+        <tr>
+          <th></th>
+          <th>Date</th>
+          <th>Category</th>
+          <th>Title (English)</th>
+          <th>Slug</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <% news.forEach(function (item) { %>
+          <tr>
+            <td>
+              <% if (item.image) { %>
+                <span class="admin-gallery-thumb" style="background-image:url('<%= item.image %>'); width:56px; height:40px; border-radius:6px; display:inline-block;"></span>
+              <% } %>
+            </td>
+            <td><%= item.date %></td>
+            <td><span class="admin-badge"><%= item.category %></span></td>
+            <td><%= item.title.en %></td>
+            <td class="admin-muted">/news/<%= item.slug %></td>
+            <td class="admin-row-actions">
+              <a href="/admin/news/<%= item.id %>/edit" class="admin-link">Edit</a>
+              <form action="/admin/news/<%= item.id %>/delete" method="POST" class="admin-inline-form" data-confirm="Delete this article? This cannot be undone.">
+                <button type="submit" class="admin-link admin-link-danger">Delete</button>
+              </form>
+            </td>
+          </tr>
+        <% }); %>
+      </tbody>
+    </table>
+  </div>
+<% } %>

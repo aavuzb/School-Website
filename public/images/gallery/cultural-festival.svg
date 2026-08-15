@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c557f"/>
+      <stop offset="100%" stop-color="#d9a441"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+
+  <!-- bunting string -->
+  <path d="M 60,150 Q 400,220 740,150" fill="none" stroke="#f4f7fa" stroke-width="4" stroke-opacity="0.7"/>
+  <g>
+    <polygon points="140,158 190,158 165,225" fill="#f4f7fa"/>
+    <polygon points="230,172 280,172 255,239" fill="#0d2138"/>
+    <polygon points="320,182 370,182 345,249" fill="#0f8a72"/>
+    <polygon points="410,184 460,184 435,251" fill="#f4f7fa"/>
+    <polygon points="500,177 550,177 525,244" fill="#0d2138"/>
+    <polygon points="590,164 640,164 615,231" fill="#0f8a72"/>
+  </g>
+
+  <g transform="translate(400,390)">
+    <ellipse cx="0" cy="130" rx="110" ry="16" fill="#0d2138" opacity="0.25"/>
+
+    <!-- hanging string -->
+    <line x1="0" y1="-165" x2="0" y2="-118" stroke="#f4f7fa" stroke-width="4" stroke-opacity="0.8"/>
+
+    <!-- paper lantern -->
+    <rect x="-22" y="-122" width="44" height="16" rx="4" fill="#0d2138"/>
+    <ellipse cx="0" cy="-35" rx="88" ry="95" fill="#f4f7fa"/>
+    <path d="M -88,-35 Q 0,-15 88,-35" fill="none" stroke="#d9a441" stroke-width="5" stroke-opacity="0.55"/>
+    <path d="M -82,-70 Q 0,-50 82,-70" fill="none" stroke="#d9a441" stroke-width="5" stroke-opacity="0.55"/>
+    <path d="M -82,0 Q 0,20 82,0" fill="none" stroke="#d9a441" stroke-width="5" stroke-opacity="0.55"/>
+    <line x1="0" y1="-128" x2="0" y2="58" stroke="#d9a441" stroke-width="5" stroke-opacity="0.55"/>
+    <rect x="-22" y="58" width="44" height="16" rx="4" fill="#0d2138"/>
+
+    <!-- tassel -->
+    <line x1="0" y1="74" x2="0" y2="105" stroke="#0d2138" stroke-width="4"/>
+    <path d="M -16,105 L 16,105 L 10,140 L -10,140 Z" fill="#0d2138"/>
+  </g>
+
+  <!-- sparkle stars -->
+  <g fill="#ffffff">
+    <circle cx="210" cy="460" r="6"/>
+    <circle cx="605" cy="440" r="5"/>
+    <circle cx="230" cy="300" r="4"/>
+    <circle cx="590" cy="290" r="6"/>
+  </g>
+</svg>

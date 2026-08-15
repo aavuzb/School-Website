@@ -1,0 +1,20 @@
+<a href="/admin/messages" class="admin-back-link">← Back to Messages</a>
+
+<div class="admin-panel" style="max-width:640px;">
+  <dl class="admin-detail-list">
+    <dt>Name</dt><dd><%= item.name %></dd>
+    <dt>Email</dt><dd><a href="mailto:<%= item.email %>"><%= item.email %></a></dd>
+    <dt>Phone</dt><dd><%= item.phone || '—' %></dd>
+    <dt>Subject</dt><dd><%= item.subject || '—' %></dd>
+    <dt>Received</dt><dd><%= new Date(item.receivedAt).toLocaleString() %></dd>
+  </dl>
+  <h2 style="margin-top:24px;">Message</h2>
+  <p style="white-space:pre-wrap; color:var(--admin-text);"><%= item.message %></p>
+
+  <div class="admin-form-actions">
+    <a href="mailto:<%= item.email %>" class="btn btn-primary">Reply by Email</a>
+    <form action="/admin/messages/<%= item.id %>/delete" method="POST" data-confirm="Delete this message?">
+      <button type="submit" class="btn btn-ghost">Delete</button>
+    </form>
+  </div>
+</div>

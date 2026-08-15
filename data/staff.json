@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "initials": "AK",
+    "name": "Aziza Karimova",
+    "position": {
+      "en": "Principal",
+      "uz": "Direktor",
+      "ko": "교장"
+    },
+    "department": {
+      "en": "School Leadership",
+      "uz": "Maktab rahbariyati",
+      "ko": "학교 경영진"
+    }
+  },
+  {
+    "id": 2,
+    "initials": "JP",
+    "name": "James Peterson",
+    "position": {
+      "en": "English Department Head",
+      "uz": "Ingliz tili bo'limi boshlig'i",
+      "ko": "영어과 부장"
+    },
+    "department": {
+      "en": "English Language",
+      "uz": "Ingliz tili",
+      "ko": "영어"
+    }
+  },
+  {
+    "id": 3,
+    "initials": "MK",
+    "name": "Kim Min-jun",
+    "position": {
+      "en": "Korean Language Teacher",
+      "uz": "Koreys tili o'qituvchisi",
+      "ko": "한국어 교사"
+    },
+    "department": {
+      "en": "Korean Language",
+      "uz": "Koreys tili",
+      "ko": "한국어"
+    }
+  },
+  {
+    "id": 4,
+    "initials": "DT",
+    "name": "Dilnoza Tosheva",
+    "position": {
+      "en": "Uzbek Language & Literature Teacher",
+      "uz": "Ona tili va adabiyot o'qituvchisi",
+      "ko": "우즈베크어 및 문학 교사"
+    },
+    "department": {
+      "en": "Uzbek Language",
+      "uz": "Ona tili",
+      "ko": "우즈베크어"
+    }
+  },
+  {
+    "id": 5,
+    "initials": "SL",
+    "name": "Park Soo-yeon",
+    "position": {
+      "en": "Mathematics Teacher",
+      "uz": "Matematika o'qituvchisi",
+      "ko": "수학 교사"
+    },
+    "department": {
+      "en": "Mathematics",
+      "uz": "Matematika",
+      "ko": "수학"
+    }
+  },
+  {
+    "id": 6,
+    "initials": "BR",
+    "name": "Bekzod Rakhimov",
+    "position": {
+      "en": "Science Teacher",
+      "uz": "Tabiiy fanlar o'qituvchisi",
+      "ko": "과학 교사"
+    },
+    "department": {
+      "en": "Science",
+      "uz": "Tabiiy fanlar",
+      "ko": "과학"
+    }
+  },
+  {
+    "id": 7,
+    "initials": "EW",
+    "name": "Emily Watson",
+    "position": {
+      "en": "Kindergarten Lead Teacher",
+      "uz": "Bog'cha guruhi bosh tarbiyachisi",
+      "ko": "유치부 담임교사"
+    },
+    "department": {
+      "en": "Early Years",
+      "uz": "Maktabgacha ta'lim",
+      "ko": "유아 교육"
+    }
+  },
+  {
+    "id": 8,
+    "initials": "NY",
+    "name": "Nodira Yusupova",
+    "position": {
+      "en": "Admissions Coordinator",
+      "uz": "Qabul bo'limi koordinatori",
+      "ko": "입학 담당 코디네이터"
+    },
+    "department": {
+      "en": "Admissions Office",
+      "uz": "Qabul bo'limi",
+      "ko": "입학 사무실"
+    }
+  }
+]

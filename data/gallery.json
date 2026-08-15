@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "image": "/images/gallery/classroom-learning.svg",
+    "colorA": "#1b3a5c",
+    "colorB": "#2c557f",
+    "caption": {
+      "en": "Classroom Learning",
+      "uz": "Sinf mashg'ulotlari",
+      "ko": "수업 활동"
+    }
+  },
+  {
+    "id": 2,
+    "image": "/images/gallery/science-lab.svg",
+    "colorA": "#264a6b",
+    "colorB": "#3a6690",
+    "caption": {
+      "en": "Science Lab",
+      "uz": "Ilmiy laboratoriya",
+      "ko": "과학 실험실"
+    }
+  },
+  {
+    "id": 3,
+    "image": "/images/gallery/sports-day.svg",
+    "colorA": "#b8842b",
+    "colorB": "#d9a441",
+    "caption": {
+      "en": "Sports Day",
+      "uz": "Sport kuni",
+      "ko": "체육 대회"
+    }
+  },
+  {
+    "id": 4,
+    "image": "/images/gallery/art-music.svg",
+    "colorA": "#1b3a5c",
+    "colorB": "#3a6690",
+    "caption": {
+      "en": "Art & Music",
+      "uz": "San'at va musiqa",
+      "ko": "미술 & 음악"
+    }
+  },
+  {
+    "id": 5,
+    "image": "/images/gallery/library-time.svg",
+    "colorA": "#10263d",
+    "colorB": "#2c557f",
+    "caption": {
+      "en": "Library Time",
+      "uz": "Kutubxona vaqti",
+      "ko": "도서관 시간"
+    }
+  },
+  {
+    "id": 6,
+    "image": "/images/gallery/graduation-day.svg",
+    "colorA": "#b8842b",
+    "colorB": "#8a611f",
+    "caption": {
+      "en": "Graduation Day",
+      "uz": "Bitiruv kuni",
+      "ko": "졸업식"
+    }
+  },
+  {
+    "id": 7,
+    "image": "/images/gallery/cultural-festival.svg",
+    "colorA": "#2c557f",
+    "colorB": "#d9a441",
+    "caption": {
+      "en": "Cultural Festival",
+      "uz": "Madaniy festival",
+      "ko": "문화 축제"
+    }
+  },
+  {
+    "id": 8,
+    "image": "/images/gallery/field-trip.svg",
+    "colorA": "#1b3a5c",
+    "colorB": "#264a6b",
+    "caption": {
+      "en": "Field Trip",
+      "uz": "Ekskursiya",
+      "ko": "현장 학습"
+    }
+  }
+]

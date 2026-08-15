@@ -1,0 +1,39 @@
+<%
+  const c = item.caption || {};
+%>
+<form action="<%= isNew ? '/admin/gallery/new' : `/admin/gallery/${item.id}/edit` %>" method="POST" enctype="multipart/form-data" class="admin-form">
+  <div class="admin-panel">
+    <h2>Photo</h2>
+    <% if (!isNew && item.image) { %>
+      <div class="admin-gallery-thumb" style="background-image:url('<%= item.image %>'); width:220px; height:160px; margin-bottom:16px;"></div>
+    <% } %>
+    <div class="field">
+      <label for="image">Upload Image <span class="admin-muted">(JPG, PNG, WEBP, or GIF, up to 5MB<%= isNew ? '' : ' — leave blank to keep current photo' %>)</span></label>
+      <input type="file" id="image" name="image" accept=".jpg,.jpeg,.png,.webp,.gif">
+    </div>
+    <% if (isNew) { %>
+      <p class="admin-muted">If you don't upload a photo, a placeholder color tile will be shown instead until you add one.</p>
+    <% } %>
+  </div>
+
+  <div class="admin-panel">
+    <h2>Caption</h2>
+    <div class="field">
+      <label for="caption-en">English <span class="admin-muted">(required)</span></label>
+      <input type="text" id="caption-en" name="caption[en]" value="<%= c.en || '' %>" required>
+    </div>
+    <div class="field">
+      <label for="caption-uz">Uzbek <span class="admin-muted">(optional)</span></label>
+      <input type="text" id="caption-uz" name="caption[uz]" value="<%= c.uz || '' %>">
+    </div>
+    <div class="field">
+      <label for="caption-ko">Korean <span class="admin-muted">(optional)</span></label>
+      <input type="text" id="caption-ko" name="caption[ko]" value="<%= c.ko || '' %>">
+    </div>
+  </div>
+
+  <div class="admin-form-actions">
+    <button type="submit" class="btn btn-primary"><%= isNew ? 'Add Photo' : 'Save Changes' %></button>
+    <a href="/admin/gallery" class="btn btn-ghost">Cancel</a>
+  </div>
+</form>

@@ -1,0 +1,66 @@
+<%
+  const p = item.position || {};
+  const d = item.department || {};
+%>
+<form action="<%= isNew ? '/admin/staff/new' : `/admin/staff/${item.id}/edit` %>" method="POST" class="admin-form">
+  <div class="admin-panel">
+    <h2>Details</h2>
+    <div class="admin-form-row">
+      <div class="field">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" value="<%= item.name || '' %>" required>
+      </div>
+      <div class="field">
+        <label for="initials">Avatar Initials <span class="admin-muted">(optional, e.g. "AK")</span></label>
+        <input type="text" id="initials" name="initials" value="<%= item.initials || '' %>" maxlength="3">
+      </div>
+    </div>
+  </div>
+
+  <div class="admin-panel">
+    <h2>English <span class="admin-muted">(required)</span></h2>
+    <div class="admin-form-row">
+      <div class="field">
+        <label for="position-en">Position</label>
+        <input type="text" id="position-en" name="position[en]" value="<%= p.en || '' %>" required>
+      </div>
+      <div class="field">
+        <label for="department-en">Department</label>
+        <input type="text" id="department-en" name="department[en]" value="<%= d.en || '' %>" required>
+      </div>
+    </div>
+  </div>
+
+  <div class="admin-panel">
+    <h2>Uzbek <span class="admin-muted">(optional &mdash; falls back to English if left blank)</span></h2>
+    <div class="admin-form-row">
+      <div class="field">
+        <label for="position-uz">Position</label>
+        <input type="text" id="position-uz" name="position[uz]" value="<%= p.uz || '' %>">
+      </div>
+      <div class="field">
+        <label for="department-uz">Department</label>
+        <input type="text" id="department-uz" name="department[uz]" value="<%= d.uz || '' %>">
+      </div>
+    </div>
+  </div>
+
+  <div class="admin-panel">
+    <h2>Korean <span class="admin-muted">(optional &mdash; falls back to English if left blank)</span></h2>
+    <div class="admin-form-row">
+      <div class="field">
+        <label for="position-ko">Position</label>
+        <input type="text" id="position-ko" name="position[ko]" value="<%= p.ko || '' %>">
+      </div>
+      <div class="field">
+        <label for="department-ko">Department</label>
+        <input type="text" id="department-ko" name="department[ko]" value="<%= d.ko || '' %>">
+      </div>
+    </div>
+  </div>
+
+  <div class="admin-form-actions">
+    <button type="submit" class="btn btn-primary"><%= isNew ? 'Add Staff Member' : 'Save Changes' %></button>
+    <a href="/admin/staff" class="btn btn-ghost">Cancel</a>
+  </div>
+</form>

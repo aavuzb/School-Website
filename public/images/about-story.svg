@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d2138"/>
+      <stop offset="100%" stop-color="#0f8a72"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#dots)"/>
+
+  <!-- distant orbit rings, echoing the hero motif -->
+  <circle cx="960" cy="120" r="110" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="220" cy="320" r="80" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+
+  <g transform="translate(600,220)">
+    <ellipse cx="0" cy="150" rx="230" ry="22" fill="#0a1a2c" opacity="0.3"/>
+
+    <!-- open book -->
+    <path d="M -230,60 Q -230,-30 -14,10 L -14,150 Q -230,120 -230,80 Z" fill="#f4f7fa"/>
+    <path d="M 230,60 Q 230,-30 14,10 L 14,150 Q 230,120 230,80 Z" fill="#fdf6e8"/>
+    <path d="M -14,10 Q 0,2 14,10 L 14,150 Q 0,142 -14,150 Z" fill="#e2e8f0"/>
+
+    <line x1="-195" y1="30" x2="-55" y2="10" stroke="#c7d0da" stroke-width="6" stroke-linecap="round"/>
+    <line x1="-195" y1="60" x2="-55" y2="40" stroke="#c7d0da" stroke-width="6" stroke-linecap="round"/>
+    <line x1="-195" y1="90" x2="-70" y2="72" stroke="#c7d0da" stroke-width="6" stroke-linecap="round"/>
+    <line x1="55" y1="10" x2="195" y2="30" stroke="#e3d6b3" stroke-width="6" stroke-linecap="round"/>
+    <line x1="55" y1="40" x2="195" y2="60" stroke="#e3d6b3" stroke-width="6" stroke-linecap="round"/>
+    <line x1="70" y1="72" x2="195" y2="90" stroke="#e3d6b3" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- sprout growing from the book's spine -->
+    <path d="M 0,10 C 0,-40 -34,-55 -34,-95" fill="none" stroke="#12a687" stroke-width="9" stroke-linecap="round"/>
+    <path d="M 0,10 C 0,-55 30,-75 30,-125" fill="none" stroke="#12a687" stroke-width="9" stroke-linecap="round"/>
+    <path d="M 0,10 C 0,-30 4,-60 4,-100" fill="none" stroke="#0f8a72" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="-34" cy="-100" rx="26" ry="17" fill="#f0c876" transform="rotate(-30 -34 -100)"/>
+    <ellipse cx="30" cy="-130" rx="26" ry="17" fill="#d9a441" transform="rotate(25 30 -130)"/>
+    <ellipse cx="4" cy="-108" rx="24" ry="16" fill="#f4f7fa" transform="rotate(-5 4 -108)"/>
+
+    <!-- small sparkles -->
+    <g fill="#ffffff">
+      <circle cx="-290" cy="-130" r="5"/>
+      <circle cx="300" cy="-100" r="6"/>
+      <circle cx="-270" cy="130" r="4"/>
+      <circle cx="290" cy="140" r="5"/>
+    </g>
+  </g>
+</svg>

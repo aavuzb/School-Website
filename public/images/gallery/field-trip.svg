@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b3a5c"/>
+      <stop offset="100%" stop-color="#264a6b"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+
+  <!-- sun -->
+  <circle cx="600" cy="130" r="46" fill="#f0c876"/>
+
+  <!-- hills -->
+  <path d="M 0,420 Q 200,360 400,410 T 800,400 L 800,600 L 0,600 Z" fill="#0f8a72" opacity="0.55"/>
+  <path d="M 0,460 Q 220,410 460,450 T 800,440 L 800,600 L 0,600 Z" fill="#12a687" opacity="0.55"/>
+
+  <g transform="translate(400,340)">
+    <ellipse cx="0" cy="140" rx="220" ry="20" fill="#0d2138" opacity="0.35"/>
+
+    <!-- bus body -->
+    <rect x="-230" y="-90" width="460" height="170" rx="30" fill="#f4f7fa"/>
+    <rect x="-230" y="-90" width="460" height="60" rx="30" fill="#d9a441"/>
+    <rect x="-200" y="-20" width="90" height="70" rx="10" fill="#0d2138"/>
+    <rect x="-90" y="-20" width="90" height="70" rx="10" fill="#2c557f"/>
+    <rect x="20" y="-20" width="90" height="70" rx="10" fill="#2c557f"/>
+    <rect x="130" y="-20" width="80" height="70" rx="10" fill="#0d2138"/>
+
+    <!-- wheels -->
+    <circle cx="-140" cy="90" r="38" fill="#0d2138"/>
+    <circle cx="-140" cy="90" r="16" fill="#c7d0da"/>
+    <circle cx="140" cy="90" r="38" fill="#0d2138"/>
+    <circle cx="140" cy="90" r="16" fill="#c7d0da"/>
+
+    <!-- headlight -->
+    <circle cx="215" cy="55" r="10" fill="#f0c876"/>
+  </g>
+
+  <!-- clouds -->
+  <g fill="#ffffff" fill-opacity="0.5">
+    <ellipse cx="130" cy="100" rx="42" ry="20"/>
+    <ellipse cx="165" cy="90" rx="30" ry="16"/>
+    <ellipse cx="690" cy="230" rx="36" ry="16"/>
+  </g>
+</svg>

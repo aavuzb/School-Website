@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f4a68"/>
+      <stop offset="100%" stop-color="#0f8a72"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+
+  <g transform="translate(400,300)">
+    <ellipse cx="0" cy="175" rx="150" ry="20" fill="#0d2138" opacity="0.3"/>
+
+    <!-- orbit rings -->
+    <ellipse cx="0" cy="0" rx="240" ry="90" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2.5" transform="rotate(20)"/>
+    <ellipse cx="0" cy="0" rx="240" ry="90" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2.5" transform="rotate(-35)"/>
+    <circle cx="205" cy="-35" r="7" fill="#f0c876"/>
+    <circle cx="-195" cy="60" r="6" fill="#f0c876"/>
+    <circle cx="-40" cy="-115" r="5" fill="#ffffff"/>
+
+    <!-- flask -->
+    <path d="M -30,-150 L -30,-40 L -110,120 Q -120,150 -90,150 L 90,150 Q 120,150 110,120 L 30,-40 L 30,-150 Z"
+          fill="#f4f7fa" fill-opacity="0.16" stroke="#f4f7fa" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M -84,60 Q 0,20 84,60 L 106,116 Q 116,144 90,144 L -90,144 Q -116,144 -106,116 Z" fill="#d9a441"/>
+    <rect x="-42" y="-165" width="84" height="24" rx="8" fill="#f4f7fa"/>
+
+    <!-- bubbles -->
+    <circle cx="-10" cy="90" r="10" fill="#12a687"/>
+    <circle cx="30" cy="105" r="7" fill="#f0c876"/>
+    <circle cx="-30" cy="115" r="6" fill="#f4f7fa"/>
+    <circle cx="10" cy="70" r="5" fill="#f4f7fa"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<section class="page-header">
+  <div class="container">
+    <h1 class="reveal"><%= __('staff.title') %></h1>
+    <p class="reveal"><%= __('staff.subtitle') %></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <% if (staff.length === 0) { %>
+      <p style="text-align:center; color:var(--color-text-muted); font-size:1.05rem;"><%= __('staff.empty') %></p>
+    <% } else { %>
+      <div class="grid grid-4 reveal-group">
+        <% staff.forEach(function (person) { %>
+          <div class="staff-card reveal">
+            <div class="staff-avatar"><%= person.initials %></div>
+            <h3><%= person.name %></h3>
+            <p class="staff-position"><%= person.position %></p>
+            <p class="staff-department"><%= person.department %></p>
+          </div>
+        <% }); %>
+      </div>
+    <% } %>
+  </div>
+</section>
